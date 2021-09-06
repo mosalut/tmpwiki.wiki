@@ -22,7 +22,7 @@ By installation, there will be a _.mtcoin_ folder created in you home directory,
 `cd ~/.mtcoin`<br />
 Then you can see a file named _config_, Edit it:<br />
 `$ vi config`<br />
-go to section _[server]_, to modify its content to seed node addresses and ports you know, separete them by `,`. It looks like:<br />
+go to section _[server]_, to modify its content to seed node addresses and ports you know, separate them by `,`. It looks like:<br />
 `seed_address=xxx.xxx.xxx.xxx:xxxxx,yyy.yyy.yyy.yyy:yyyyy,zzz.zzz.zzz.zzz:zzzzz`<br />
 
 
