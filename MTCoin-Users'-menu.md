@@ -37,17 +37,20 @@ It can be resolved by reinstalling the program.<br />
 you must wait a while, for the blockchain synchroning.<br /><br />
 
 #### Looking over chain status
-`$ mtcoin-cli getstatus`<br />
+`$ mtcoin-cli getstatus`
+<br />
 
 #### Getting a new wallet address
-`$ mtcoin-cli getnewaddress`<br />
+`$ mtcoin-cli getnewaddress`
+<br />
 
 #### listing all wallet addresses of this node
-`$ mtcoin-cli listwallets`<br />
+`$ mtcoin-cli listwallets`
+<br />
 
 #### Looking over UTXOs
-`$ mtcoin-cli listunspent`<br /><br /><br />
-
+`$ mtcoin-cli listunspent`
+<br /><br /><br />
 
 ## WINDOWS:
 #### Download
