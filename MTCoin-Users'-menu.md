@@ -1,6 +1,6 @@
 # Quick Start
-<br /><br />
-## UNIX & other UNIX like systems:
+<br />
+## UNIX & other UNIX like systems:<br />
 #### Download
 You should download the [mtcoin latest version](https://github.com/mosalut/mtcoin/releases/download/v0.9.1-beta/mtcoin-v0.9.1-beta.tar) here
 
