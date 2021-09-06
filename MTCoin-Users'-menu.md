@@ -18,7 +18,7 @@ by root permission before installation.<br />
 **_Warning:  Uninstalling the program, the current node wallets will be deleted. Maybe you want to make a backup by copy file wallet.dat from $home/.mtcoin/ to anywhere._**<br />
 
 #### configuration
-By installation, there will be a _.mtcoin_ folder created in you home direct, go into it:<br />
+By installation, there will be a _.mtcoin_ folder created in you home directory, go into it:<br />
 `cd ~/.mtcoin`<br />
 Then you can see a file named _config_, Edit it:<br />
 `$ vi config`<br />
