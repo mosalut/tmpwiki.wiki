@@ -15,7 +15,7 @@ by root permission.<br /><br />
 If there is any version of mtcoin that has been installed in the system untill now, you should run<br />
 `$ sudo ./uninstall.sh`<br />
 by root permission before installation.<br />
-**_Warning:  Uninstalling the program, the current node wallets will be deleted. Maybe you want to make a backup by copy file wallet.dat from $home/.mtcoin/ to anywhere._**<br />
+**_Warning:  Uninstalling the program, the current node wallets will be deleted. Maybe you want to make a backup by copy file wallet.dat from $home/.mtcoin/ to anywhere._**<br /><br />
 
 #### configuration
 By installation, there will be a _.mtcoin_ folder created in you home directory, go into it:<br />
@@ -34,19 +34,19 @@ Put it to the backround-end by type `ctrl + z` and excute `$ bg 1`<br /><br />
 It's going to create the _db*_ folders in _.mtcoin_ and the genesis block as well.<br />
 If there is any _db*_ in the directory before initialization, Maybe caused some errors.<br />
 It can be resolved by reinstalling the program.<br />
-you must wait a while, for the blockchain synchroning.<br />
+you must wait a while, for the blockchain synchroning.<br /><br />
 
 #### Looking over chain status
-`$ mtcoin-cli getstatus`
+`$ mtcoin-cli getstatus`<br />
 
 #### Getting a new wallet address
-`$ mtcoin-cli getnewaddress`
+`$ mtcoin-cli getnewaddress`<br />
 
 #### listing all wallet addresses of this node
-`$ mtcoin-cli listwallets`
+`$ mtcoin-cli listwallets`<br />
 
 #### Looking over UTXOs
-`$ mtcoin-cli listunspent`
+`$ mtcoin-cli listunspent`<br /><br /><br />
 
 
 ## WINDOWS:
