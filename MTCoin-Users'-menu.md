@@ -37,7 +37,7 @@ Put it to the backround-end by type `ctrl + z` and excute `$ bg 1`<br /><br />
 #### Initialization
 `$ mtcoin-cli init`<br />
 It's going to create the _db*_ folders in _.mtcoin_ and the genesis block as well.<br />
-If there is any _db*_ in the directory before initialization, Maybe caused some errors.<br />
+If there is any _db*_ in the directory before initialization, Maybe comes some errors.<br />
 It can be resolved by reinstalling the program.<br />
 you must wait a while, for the blockchain synchroning.<br /><br />
 
