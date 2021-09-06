@@ -12,7 +12,7 @@ The version in tar file name should be in accord with the actual situation.<br /
 After this, enter the extracted directory - _mtcoin_ and run<br />
 `$ sudo ./install.sh`<br />
 by root permission.<br /><br />
-If there is any version of mtcoin that has been installed in the system untill now, you should run<br />
+If there is any version of mtcoin that has been installed in the system until now, you should run<br />
 `$ sudo ./uninstall.sh`<br />
 by root permission before installation.<br />
 **_Warning:  Uninstalling the program, the current node wallets will be deleted. Maybe you want to make a backup by copy file wallet.dat from $home/.mtcoin/ to anywhere._**<br /><br />
@@ -61,6 +61,10 @@ you must wait a while, for the blockchain synchroning.<br /><br />
 #### Looking over UTXOs
 `$ mtcoin-cli listunspent`
 <br /><br />
+
+#### Mining
+`$ mtcoind-cli startproof -address=_your wallet address_`<br />
+It will not stop until mtcoind quit.
 
 #### Stop mtcoind
 `$ mtcoin-cli stop`
