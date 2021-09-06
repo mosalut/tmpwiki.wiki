@@ -22,9 +22,31 @@ By installation, there will be a _.mtcoin_ folder created in you home directory,
 `cd ~/.mtcoin`<br />
 Then you can see a file named _config_, Edit it:<br />
 `$ vi config`<br />
-go to section _[server]_, to modify its content to seed node addresses and ports you know, separate them by `,`. It looks like:<br />
-`seed_address=xxx.xxx.xxx.xxx:xxxxx,yyy.yyy.yyy.yyy:yyyyy,zzz.zzz.zzz.zzz:zzzzz`<br />
+go to section _[server]_, modify its content to seed node addresses and ports you know, and separate them by `,`. It looks like:<br />
+`seed_address=xxx.xxx.xxx.xxx:xxxxx,yyy.yyy.yyy.yyy:yyyyy,zzz.zzz.zzz.zzz:zzzzz`<br /><br />
 
+#### Start RPC server
+`$ mtcoind`<br />
+Put it to the backround-end by type `ctrl + z` and excute `$ bg 1`<br /><br />
+
+#### Initialization
+`$ mtcoin-cli init`<br />
+It's going to create the _db*_ folders in _.mtcoin_ and the genesis block as well.<br />
+If there is any _db*_ in the directory before initialization, Maybe caused some errors.<br />
+It can be resolved by reinstalling the program.<br />
+you must wait a while, for the blockchain synchroning.<br />
+
+#### Looking over chain status
+`$ mtcoin-cli getstatus`
+
+#### Getting a new wallet address
+`$ mtcoin-cli getnewaddress`
+
+#### listing all wallet addresses of this node
+`$ mtcoin-cli listwallets`
+
+#### Looking over UTXOs
+`$ mtcoin-cli listunspent`
 
 
 ## WINDOWS:
