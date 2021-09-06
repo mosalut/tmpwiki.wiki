@@ -38,15 +38,15 @@ you must wait a while, for the blockchain synchroning.<br /><br />
 
 #### Looking over chain status
 `$ mtcoin-cli getstatus`
-<br />
+<br /><br />
 
 #### Getting a new wallet address
 `$ mtcoin-cli getnewaddress`
-<br />
+<br /><br />
 
 #### listing all wallet addresses of this node
 `$ mtcoin-cli listwallets`
-<br />
+<br /><br />
 
 #### Looking over UTXOs
 `$ mtcoin-cli listunspent`
