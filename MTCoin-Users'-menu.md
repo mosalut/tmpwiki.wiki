@@ -23,8 +23,18 @@ By installation, there will be a _.mtcoin_ folder created in you home directory,
 Then you can see a file named _config_, Edit it:<br />
 `$ vi config`<br />
 go to section _[server]_, modify its content to seed node addresses and ports you know, and separate them by `,`. It looks like:<br />
-`seed_address=xxx.xxx.xxx.xxx:xxxxx,yyy.yyy.yyy.yyy:yyyyy,zzz.zzz.zzz.zzz:zzzzz`<br /><br />
+`seed_address=xxx.xxx.xxx.xxx:xxxxx,yyy.yyy.yyy.yyy:yyyyy,zzz.zzz.zzz.zzz:zzzzz`<br /><br /><br />
 
+
+## WINDOWS:
+// todo
+
+
+***
+
+<br /><br /><br />
+
+## Basic commands
 #### Start RPC server
 `$ mtcoind`<br />
 Put it to the backround-end by type `ctrl + z` and excute `$ bg 1`<br /><br />
@@ -44,16 +54,13 @@ you must wait a while, for the blockchain synchroning.<br /><br />
 `$ mtcoin-cli getnewaddress`
 <br /><br />
 
-#### listing all wallet addresses of this node
+#### Listing all wallet addresses of this node
 `$ mtcoin-cli listwallets`
 <br /><br />
 
 #### Looking over UTXOs
 `$ mtcoin-cli listunspent`
-<br /><br /><br />
+<br /><br />
 
-## WINDOWS:
-#### Download
-You should download the [mtcoin latest version](https://github.com/mosalut/mtcoin/releases/download/v0.9.1-beta/mtcoin-v0.9.1-windows-beta.rar) here
-
-
+#### Stop mtcoind
+`$ mtcoin-cli stop`
