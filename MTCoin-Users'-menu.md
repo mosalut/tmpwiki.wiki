@@ -29,8 +29,6 @@ go to section _[server]_, modify its content to seed node addresses and ports yo
 ## WINDOWS:
 // todo
 
-<br /><br /><br />
-
 ## Basic commands
 #### Start RPC server
 `$ mtcoind`<br />
