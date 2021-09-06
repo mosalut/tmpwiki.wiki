@@ -9,7 +9,7 @@ You should download the [mtcoin latest version](https://github.com/mosalut/mtcoi
 To extract the downloaded tar file by<br />
 `$ tar -zvxf mtcoin-v0.9.1-beta.tar`.<br />
 The version in tar file name should be in accord with the actual situation.<br /><br />
-After this, go into the extracted directory - _mtcoin_ and run<br />
+After this, enter the extracted directory - _mtcoin_ and run<br />
 `$ sudo ./install.sh`<br />
 by root permission.<br /><br />
 If there is any version of mtcoin that has been installed in the system untill now, you should run<br />
