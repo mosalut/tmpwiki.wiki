@@ -5,7 +5,7 @@
 
 #### Download
 You should download the [mtcoin latest version](https://github.com/mosalut/mtcoin/releases/download/v0.9.1-beta/mtcoin-v0.9.1-beta.tar) here<br /><br />
-#### Install
+#### Installation
 To extract the downloaded tar file by<br />
 `$ tar -zvxf mtcoin-v0.9.1-beta.tar`.<br />
 The version in tar file name should be in accord with the actual situation.<br /><br />
