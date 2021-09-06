@@ -59,7 +59,7 @@ you must wait a while, for the blockchain synchroning.<br /><br />
 
 #### Mining
 `$ mtcoind-cli startproof -address=_your wallet address_`<br />
-It won't stop until mtcoind quit.
+It won't stop until mtcoind quit.<br /><br />
 
 #### Stop mtcoind
 `$ mtcoin-cli stop`
