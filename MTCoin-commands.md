@@ -1,6 +1,7 @@
 # MTCoin commands
 
 ### init ###
+`$ mtcoin-cli init`<br />
 It's going to create the db* folders in .mtcoin and the genesis block as well.<br />
 If there is any db* in the directory before initialization, Maybe comes some errors.<br />
 It can be resolved by reinstalling the program.<br />
@@ -8,10 +9,10 @@ you must wait a while, for the block chain synchronizing.<br /><br />
 
 By command init, you could create the brand new databases of a chain.<br />
 It include a status database,a block database,a index database and a UTXO set database. A genesis block's content and its information will be in these database as well.<br />
-Command init only should just be executed once in the whole life cycle of a chain.<br />
-`$ mtcoin-cli init`
+Command init only should just be executed once in the whole life cycle of a chain.<br /><br />
 
 ### getstatus ###
+`$ mtcoin-cli getstatus`<br />
 It's going to show the global status of a block chain.<br /><br />
 
 By command getstatus, you could see the columns below:<br />
@@ -37,8 +38,6 @@ By command getstatus, you could see the columns below:<br />
 ##### coins #####
 > The type of coins and its basic content.<br />
 <br />
-`mtcoin-cli getstatus`
-<br /><br />
 
 ### getblockchain ###
 ### getblock ###
