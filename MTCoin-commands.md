@@ -47,7 +47,8 @@ By command init, you could see the columns below:<br />
 #### head ####
 > the block's head.<br />
 #### traditions ####
-> the traditions in the block.<br /><br />
+> the traditions in the block.<br />
+<br />
 
 In the _head_:
 ##### version: #####
