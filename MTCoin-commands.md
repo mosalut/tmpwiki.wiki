@@ -41,7 +41,7 @@ By command getstatus, you could see the columns below:<br />
 
 ### getblockchain ###
 `$ mtcoin-cli getblockchain [-top=value]`
-It's going to list blocks of a chain order by descending. The top argument assigns the quantity of blocks that should be listed and the default is 10.<br />
+It's going to list blocks of a chain order by descending. The top option is not required, it assigns the quantity of blocks that should be listed and the default is 10.<br />
 
 By command init, you could see the columns below:<br />
 #### head ####
@@ -68,10 +68,13 @@ In the _head_:
 ##### target bits hex: #####
 > Display target bits in hex.<br />
 ##### nonce: #####
-> A nonce number of the block.<br /><br />
-
+> A nonce number of the block.<br />
+<br />
 
 ### getblock ###
+`$ mtcoin-cli getblock _-hash=a-block-hash_`<br />
+It's going to display a block by its hash.The option _hash_ is required, it assigns a hash to match out the block.<br />
+
 ### getindex ###
 ### getblockbyheight ###
 ### getrawtradition ###
