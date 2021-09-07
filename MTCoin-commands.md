@@ -37,6 +37,8 @@ By command getstatus, you could see the columns below:<br />
 ##### coins #####
 > The type of coins and its basic content.<br />
 <br />
+`mtcoin-cli getstatus`
+<br /><br />
 
 ### getblockchain ###
 ### getblock ###
