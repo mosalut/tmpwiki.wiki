@@ -35,7 +35,8 @@ By command getstatus, you could see the columns below:<br />
 ##### mining duration #####
 > The actrual mining time of the latest block of a chain.<br />
 ##### coins #####
-> The type of coins and its basic content.<br /> <
+> The type of coins and its basic content.<br />
+<br />
 
 ### getblockchain ###
 ### getblock ###
