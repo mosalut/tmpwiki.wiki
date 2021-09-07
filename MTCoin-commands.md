@@ -16,16 +16,16 @@ It's going to show the global status of a block chain.<br /><br />
 
 By command getstatus, you could see the columns below:<br />
 
-**best height**: The height of the moment latest block of a chain.
-**circulating supply**: Total balance of MTC in a chain.
-**best hash**: The hash of the moment latest block of a chain.
-**best target bits**: The target bits of the moment latest block of a chain.
-**target bits**: The target bits of the being current mined block.
-**best difficulty**: The difficulty of the moment latest block of a chain.
-**difficulty**: The diffculty of the current being mined block.
-**hash rate**: The hash rate required by the current mining.
-**mining duration**: The actrual mining time of the latest block of a chain.
-**coins**: The type of coins and its basic content.
+**best height**: The height of the moment latest block of a chain.<br />
+**circulating supply**: Total balance of MTC in a chain.<br />
+**best hash**: The hash of the moment latest block of a chain.<br />
+**best target bits**: The target bits of the moment latest block of a chain.<br />
+**target bits**: The target bits of the being current mined block.<br />
+**best difficulty**: The difficulty of the moment latest block of a chain.<br />
+**difficulty**: The diffculty of the current being mined block.<br />
+**hash rate**: The hash rate required by the current mining.<br />
+**mining duration**: The actrual mining time of the latest block of a chain.<br />
+**coins**: The type of coins and its basic content.<br /><br />
 
 ### getblockchain ###
 ### getblock ###
