@@ -34,12 +34,42 @@ By command getstatus, you could see the columns below:<br />
 ##### hash rate #####
 > The hash rate required by the current mining.<br />
 ##### mining duration #####
-> The actrual mining time of the latest block of a chain.<br />
+> The actual mining time of the latest block of a chain.<br />
 ##### coins #####
 > The type of coins and its basic content.<br />
 <br />
 
 ### getblockchain ###
+`$ mtcoin-cli getblockchain [-top=value]`
+It's going to list blocks of a chain order by descending. The top argument assigns the quantity of blocks that should be listed and the default is 10.<br />
+
+By command init, you could see the columns below:<br />
+#### head ####
+> the block's head.<br />
+#### traditions ####
+> the traditions in the block.<br /><br />
+
+In the _head_:
+##### version: #####
+> The version of this program.<br />
+##### hash: #####
+> The hash of the block.<br />
+##### prev hash: #####
+> The previous block's hash.<br />
+##### merkle hash: #####
+> The merkle root of The traditions in the block.<br />
+##### end timestamp: #####
+> The timestamp at the block being mined out.<br />
+##### mining duration: #####
+> The actual time of mining.<br />
+##### target bits: #####
+> The target bits of this mining.<br />
+##### target bits hex: #####
+> Display target bits in hex.<br />
+##### nonce: #####
+> A nonce number of the block.<br /><br />
+
+
 ### getblock ###
 ### getindex ###
 ### getblockbyheight ###
